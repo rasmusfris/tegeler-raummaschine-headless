@@ -1,0 +1,17 @@
+[Unit]
+Description=Tegeler Raummaschine Headless Reverb Server (JACK Sample-Sync)
+After=network.target sound.target
+
+[Service]
+Type=simple
+User=rasmus
+LimitRTPRIO=95
+LimitMEMLOCK=infinity
+Environment=JACK_NO_AUDIO_RESERVATION=1
+WorkingDirectory=/home/rasmus/raummaschine
+ExecStart=/home/rasmus/raummaschine/run.sh
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target

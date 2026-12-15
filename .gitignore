@@ -1,0 +1,6 @@
+raummaschine-headless
+*.bak
+*.working
+*.final
+presets/
+.DS_Store
